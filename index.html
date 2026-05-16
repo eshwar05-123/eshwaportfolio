@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eshwarapriyan Si — Java Full Stack Developer</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== LOADER ===== -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">ES</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+      <p class="loader-text">Initializing...</p>
+    </div>
+  </div>
+
+  <!-- ===== CURSOR ===== -->
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- ===== PARTICLES ===== -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>ES<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#certifications" class="nav-link">Certs</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li>
+          <a href="#contact" class="nav-hire-btn">
+            <i class="fa-solid fa-handshake"></i> Hire Me
+          </a>
+        </li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <p class="hero-greeting reveal-up">
+        <span class="dot-accent"></span> Hello, World! I'm
+      </p>
+      <h1 class="hero-name reveal-up delay-1">Eshwarapriyan Si</h1>
+      <div class="hero-role reveal-up delay-2">
+        <span class="role-prefix">I build&nbsp;</span>
+        <span class="typing-wrapper">
+          <span id="typing-text"></span><span class="type-cursor">|</span>
+        </span>
+      </div>
+      <p class="hero-tagline reveal-up delay-3">
+        Building Scalable Web Applications &amp; Modern User Experiences
+      </p>
+      <div class="hero-cta reveal-up delay-4">
+        <a href="#projects" class="btn btn-primary">
+          <i class="fa-solid fa-code"></i> View Work
+        </a>
+        <a href="resume.pdf" download class="btn btn-ghost">
+          <i class="fa-solid fa-download"></i> Download CV
+        </a>
+      </div>
+      <div class="hero-socials reveal-up delay-5">
+        <a href="https://github.com/" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://linkedin.com/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="mailto:pravinsaravanans@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+
+    <!-- Floating code card -->
+    <div class="hero-card glass reveal-right delay-2">
+      <div class="card-top-bar">
+        <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+        <span class="card-filename">Eshwar.java</span>
+      </div>
+      <pre class="code-snippet"><code><span class="c-keyword">public class</span> <span class="c-class">Eshwarapriyan</span> {
+  <span class="c-keyword">private</span> String role =
+    <span class="c-str">"Full Stack Dev"</span>;
+  <span class="c-keyword">private</span> String[] stack = {
+    <span class="c-str">"Java"</span>, <span class="c-str">"Spring Boot"</span>,
+    <span class="c-str">"Node.js"</span>, <span class="c-str">"React"</span>
+  };
+  <span class="c-keyword">public boolean</span> <span class="c-fn">isHireable</span>() {
+    <span class="c-keyword">return true</span>;
+  }
+}</code></pre>
+    </div>
+  </section>
+
+  <!-- ===== STATS ===== -->
+  <section id="stats" class="stats-section">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-card glass reveal-up">
+          <span class="stat-number" data-target="3">0</span><span class="stat-plus">+</span>
+          <p>Years Learning</p>
+        </div>
+        <div class="stat-card glass reveal-up delay-1">
+          <span class="stat-number" data-target="10">0</span><span class="stat-plus">+</span>
+          <p>Projects Built</p>
+        </div>
+        <div class="stat-card glass reveal-up delay-2">
+          <span class="stat-number" data-target="12">0</span><span class="stat-plus">+</span>
+          <p>Technologies</p>
+        </div>
+        <div class="stat-card glass reveal-up delay-3">
+          <span class="stat-number" data-target="5">0</span><span class="stat-plus">+</span>
+          <p>Certifications</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="about-section section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-tag"><i class="fa-solid fa-user"></i> About Me</p>
+        <h2 class="section-title">Crafting Code.<br/><span class="gradient-text">Delivering Value.</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-avatar-wrap reveal-left">
+          <div class="avatar-ring">
+            <div class="avatar-box glass">
+              <i class="fa-solid fa-laptop-code avatar-icon"></i>
+              <div class="avatar-badge"><i class="fa-brands fa-java"></i></div>
+            </div>
+          </div>
+          <div class="about-pills">
+            <span class="pill glass"><i class="fa-solid fa-location-dot"></i> India</span>
+            <span class="pill glass"><i class="fa-solid fa-circle status-green"></i> Open to Work</span>
+          </div>
+        </div>
+        <div class="about-text reveal-right">
+          <p>
+            I am a passionate <strong>Java Full Stack Developer</strong> skilled in building production-ready web applications from the ground up. My toolkit spans both frontend and backend — from pixel-perfect UIs to robust RESTful APIs and scalable database architectures.
+          </p>
+          <p>
+            With hands-on experience in <strong>Java, Spring Boot, JavaScript, Node.js, MongoDB, HTML, CSS,</strong> and <strong>Flutter</strong>, I love turning complex problems into elegant, maintainable solutions. I care deeply about code quality, performance, and user experience.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <i class="fa-solid fa-check-circle"></i>
+              <span>Clean Architecture & Design Patterns</span>
+            </div>
+            <div class="highlight-item">
+              <i class="fa-solid fa-check-circle"></i>
+              <span>REST API Design & Integration</span>
+            </div>
+            <div class="highlight-item">
+              <i class="fa-solid fa-check-circle"></i>
+              <span>Responsive & Accessible UI</span>
+            </div>
+            <div class="highlight-item">
+              <i class="fa-solid fa-check-circle"></i>
+              <span>Agile & Version Control (Git)</span>
+            </div>
+          </div>
+          <div class="about-cta">
+            <a href="mailto:pravinsaravanans@gmail.com" class="btn btn-primary">
+              <i class="fa-solid fa-paper-plane"></i> Let's Connect
+            </a>
+            <a href="resume.pdf" download class="btn btn-ghost">
+              <i class="fa-solid fa-file-pdf"></i> My Resume
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills" class="skills-section section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-tag"><i class="fa-solid fa-bolt"></i> Skills</p>
+        <h2 class="section-title">My Tech <span class="gradient-text">Arsenal</span></h2>
+      </div>
+      <div class="skills-grid">
+
+        <!-- Skill Card -->
+        <div class="skill-item glass reveal-up" data-delay="0">
+          <div class="skill-icon-wrap" style="--icon-color:#e76f51">
+            <i class="fa-brands fa-java"></i>
+          </div>
+          <span class="skill-name">Java</span>
+          <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+          <span class="skill-pct">90%</span>
+        </div>
+
+        <div class="skill-item glass reveal-up" data-delay="50">
+          <div class="skill-icon-wrap" style="--icon-color:#6bc5f8">
+            <i class="fa-solid fa-leaf"></i>
+          </div>
+          <span class="skill-name">Spring Boot</span>
+          <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          <span class="skill-pct">85%</span>
+        </div>
+
+        <div class="skill-item glass reveal-up" data-delay="100">
+          <div class="skill-icon-wrap" style="--icon-color:#f7df1e">
+            <i class="fa-brands fa-js"></i>
+          </div>
+          <span class="skill-name">JavaScript</span>
+          <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+          <span class="skill-pct">88%</span>
+        </div>
+
+        <div class="skill-item glass reveal-up" data-delay="150">
+          <div class="skill-icon-wrap" style="--icon-color:#68a063">
+            <i class="fa-brands fa-node-js"></i>
+          </div>
+          <span class="skill-name">Node.js</span>
+          <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+          <span class="skill-pct">82%</span>
+        </div>
+
+        <div class="skill-item glass reveal-up" data-delay="200">
+          <div class="skill-icon-wrap" style="--icon-color:#47a248">
+            <i class="fa-solid fa-database"></i>
+          </div>
+          <span class="skill-name">MongoDB</span>
+          <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+          <span class="skill-pct">80%</span>
+        </div>
+
+        <div class="skill-item glass reveal-up" data-delay="250">
+          <div class="skill-icon-wrap" style="--icon-color:#e34c26">
+            <i class="fa-brands fa-html5"></i>
+          </div>
+          <span class="skill-name">HTML</span>
+          <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+          <span class="skill-pct">95%</span>
+        </div>
+
+        <div class="skill-item glass reveal-up" data-delay="300">
+          <div class="skill-icon-wrap" style="--icon-color:#264de4">
+            <i class="fa-brands fa-css3-alt"></i>
+          </div>
+          <span class="skill-name">CSS</span>
+          <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+          <span class="skill-pct">90%</span>
+        </div>
+
+        <div class="skill-item glass reveal-up" data-delay="350">
+          <div class="skill-icon-wrap" style="--icon-color:#61dafb">
+            <i class="fa-brands fa-react"></i>
+          </div>
+          <span class="skill-name">React</span>
+          <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+          <span class="skill-pct">75%</span>
+        </div>
+
+        <div class="skill-item glass reveal-up" data-delay="400">
+          <div class="skill-icon-wrap" style="--icon-color:#54c5f8">
+            <i class="fa-solid fa-mobile-screen-button"></i>
+          </div>
+          <span class="skill-name">Flutter</span>
+          <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+          <span class="skill-pct">70%</span>
+        </div>
+
+        <div class="skill-item glass reveal-up" data-delay="450">
+          <div class="skill-icon-wrap" style="--icon-color:#ff6b6b">
+            <i class="fa-solid fa-plug"></i>
+          </div>
+          <span class="skill-name">REST API</span>
+          <div class="skill-bar"><div class="skill-fill" data-width="87"></div></div>
+          <span class="skill-pct">87%</span>
+        </div>
+
+        <div class="skill-item glass reveal-up" data-delay="500">
+          <div class="skill-icon-wrap" style="--icon-color:#f05032">
+            <i class="fa-brands fa-git-alt"></i>
+          </div>
+          <span class="skill-name">Git & GitHub</span>
+          <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          <span class="skill-pct">85%</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects" class="projects-section section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-tag"><i class="fa-solid fa-folder-open"></i> Projects</p>
+        <h2 class="section-title">Things I've <span class="gradient-text">Built</span></h2>
+      </div>
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <div class="project-card glass reveal-up">
+          <div class="project-header">
+            <div class="project-icon-wrap">
+              <i class="fa-solid fa-brain"></i>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/" target="_blank" title="Source Code"><i class="fa-brands fa-github"></i></a>
+              <a href="#" target="_blank" title="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">SmartLeave AI</h3>
+          <p class="project-desc">
+            AI-powered leave management system with leave approval workflows, employee dashboard, admin panel, JWT authentication, MongoDB integration, and a fully responsive UI.
+          </p>
+          <div class="project-tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span>
+          </div>
+          <div class="project-footer">
+            <span class="project-status live"><i class="fa-solid fa-circle"></i> Live</span>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card glass reveal-up delay-1 featured-card">
+          <div class="featured-badge">⭐ Featured</div>
+          <div class="project-header">
+            <div class="project-icon-wrap">
+              <i class="fa-solid fa-file-magnifying-glass"></i>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/" target="_blank" title="Source Code"><i class="fa-brands fa-github"></i></a>
+              <a href="#" target="_blank" title="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">AI Resume Analyzer</h3>
+          <p class="project-desc">
+            Web application that analyzes resumes against job descriptions, generates an ATS compatibility score, provides skill gap analysis, and delivers actionable improvement tips.
+          </p>
+          <div class="project-tags">
+            <span>JavaScript</span><span>Node.js</span><span>NLP</span><span>REST API</span>
+          </div>
+          <div class="project-footer">
+            <span class="project-status live"><i class="fa-solid fa-circle"></i> Live</span>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card glass reveal-up delay-2">
+          <div class="project-header">
+            <div class="project-icon-wrap">
+              <i class="fa-solid fa-globe"></i>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/" target="_blank" title="Source Code"><i class="fa-brands fa-github"></i></a>
+              <a href="#" target="_blank" title="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">Portfolio Website</h3>
+          <p class="project-desc">
+            Personal responsive portfolio website featuring particle animations, glassmorphism design, smooth scroll animations, and a modern dark theme to showcase projects and skills.
+          </p>
+          <div class="project-tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+          <div class="project-footer">
+            <span class="project-status live"><i class="fa-solid fa-circle"></i> Live</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION ===== -->
+  <section id="education" class="education-section section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-tag"><i class="fa-solid fa-graduation-cap"></i> Education</p>
+        <h2 class="section-title">Academic <span class="gradient-text">Journey</span></h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item reveal-up">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass">
+            <span class="timeline-date"><i class="fa-solid fa-calendar"></i> 2022 – 2026</span>
+            <h3>B.E. Computer Science & Engineering</h3>
+            <p class="timeline-institution"><i class="fa-solid fa-building-columns"></i> Anna University, Tamil Nadu</p>
+            <p class="timeline-desc">Focused on Data Structures, Operating Systems, Database Management, and Software Engineering. Active participant in coding clubs and hackathons.</p>
+            <span class="timeline-badge">CGPA: 8.2</span>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal-up delay-1">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass">
+            <span class="timeline-date"><i class="fa-solid fa-calendar"></i> 2020 – 2022</span>
+            <h3>Higher Secondary (Class XII)</h3>
+            <p class="timeline-institution"><i class="fa-solid fa-school"></i> State Board, Tamil Nadu</p>
+            <p class="timeline-desc">Completed HSC with Computer Science as a core subject. Developed foundational programming skills in C++ and basic web technologies.</p>
+            <span class="timeline-badge">Score: 64.8%</span>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal-up delay-2">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass">
+            <span class="timeline-date"><i class="fa-solid fa-calendar"></i> 2019 – 2020</span>
+            <h3>Secondary (Class X)</h3>
+            <p class="timeline-institution"><i class="fa-solid fa-school"></i> State Board, Tamil Nadu</p>
+            <p class="timeline-desc">Completed SSLC with distinction. Discovered a passion for mathematics and logical thinking, sparking an early interest in programming.</p>
+            <span class="timeline-badge">Score: 77%</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CERTIFICATIONS ===== -->
+  <section id="certifications" class="certs-section section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-tag"><i class="fa-solid fa-certificate"></i> Certifications</p>
+        <h2 class="section-title">Credentials &amp; <span class="gradient-text">Achievements</span></h2>
+      </div>
+      <div class="certs-grid">
+
+        <div class="cert-card glass reveal-up">
+          <div class="cert-logo"><i class="fa-brands fa-java" style="color:#e76f51"></i></div>
+          <div class="cert-info">
+            <h4>Java Programming Fundamentals</h4>
+            <p>Coursera / Oracle Academy</p>
+            <span class="cert-year">2023</span>
+          </div>
+          <a href="#" class="cert-link"><i class="fa-solid fa-external-link"></i></a>
+        </div>
+
+        <div class="cert-card glass reveal-up delay-1">
+          <div class="cert-logo"><i class="fa-brands fa-node-js" style="color:#68a063"></i></div>
+          <div class="cert-info">
+            <h4>Node.js & Express Bootcamp</h4>
+            <p>Udemy</p>
+            <span class="cert-year">2023</span>
+          </div>
+          <a href="#" class="cert-link"><i class="fa-solid fa-external-link"></i></a>
+        </div>
+
+        <div class="cert-card glass reveal-up delay-2">
+          <div class="cert-logo"><i class="fa-solid fa-database" style="color:#47a248"></i></div>
+          <div class="cert-info">
+            <h4>MongoDB Developer Certification</h4>
+            <p>MongoDB University</p>
+            <span class="cert-year">2024</span>
+          </div>
+          <a href="#" class="cert-link"><i class="fa-solid fa-external-link"></i></a>
+        </div>
+
+        <div class="cert-card glass reveal-up delay-3">
+          <div class="cert-logo"><i class="fa-brands fa-react" style="color:#61dafb"></i></div>
+          <div class="cert-info">
+            <h4>React — The Complete Guide</h4>
+            <p>Udemy</p>
+            <span class="cert-year">2024</span>
+          </div>
+          <a href="#" class="cert-link"><i class="fa-solid fa-external-link"></i></a>
+        </div>
+
+        <div class="cert-card glass reveal-up delay-4">
+          <div class="cert-logo"><i class="fa-solid fa-cloud" style="color:#6bc5f8"></i></div>
+          <div class="cert-info">
+            <h4>Spring Boot Microservices</h4>
+            <p>LinkedIn Learning</p>
+            <span class="cert-year">2024</span>
+          </div>
+          <a href="#" class="cert-link"><i class="fa-solid fa-external-link"></i></a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="contact-section section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-tag"><i class="fa-solid fa-envelope"></i> Contact</p>
+        <h2 class="section-title">Let's Work <span class="gradient-text">Together</span></h2>
+        <p class="section-subtitle">I'm currently available for freelance, internship, and full-time opportunities.</p>
+      </div>
+      <div class="contact-grid">
+
+        <div class="contact-info reveal-left">
+          <div class="contact-item glass">
+            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <p class="contact-label">Email</p>
+              <a href="mailto:pravinsaravanans@gmail.com">pravinsaravanans@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item glass">
+            <div class="contact-icon"><i class="fa-brands fa-github"></i></div>
+            <div>
+              <p class="contact-label">GitHub</p>
+              <a href="https://github.com/" target="_blank">github.com/Pravin</a>
+            </div>
+          </div>
+          <div class="contact-item glass">
+            <div class="contact-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+            <div>
+              <p class="contact-label">LinkedIn</p>
+              <a href="https://linkedin.com/" target="_blank">linkedin.com/in/Pravin</a>
+            </div>
+          </div>
+          <div class="contact-item glass">
+            <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <p class="contact-label">Location</p>
+              <span>Tamil Nadu, India</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form glass reveal-right" id="contact-form">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="John Doe" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="john@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" placeholder="Project Inquiry / Job Offer" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Tell me about your project or opportunity..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <i class="fa-solid fa-paper-plane"></i> Send Message
+          </button>
+          <div id="form-success" class="form-success hidden">
+            <i class="fa-solid fa-circle-check"></i> Message sent! I'll get back to you soon.
+          </div>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">
+          <a href="#home">
+            <span class="logo-bracket">&lt;</span>PS<span class="logo-bracket">/&gt;</span>
+          </a>
+          <p>Java Full Stack Developer</p>
+        </div>
+        <div class="footer-links">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-socials">
+          <a href="https://github.com/" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://linkedin.com/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="mailto:pravinsaravanans@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Pravin S. Crafted with <i class="fa-solid fa-heart" style="color:#ff6b6b"></i> &amp; lots of ☕</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== BACK TO TOP ===== -->
+  <button id="back-to-top" aria-label="Back to top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
